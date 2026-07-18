@@ -15,6 +15,9 @@ ties, offcuts. A single number you nudge up and down.
 
 > M3 × 10 socket screws: **250 in stock**.
 
+Bulk stock is the one mode you can [[count on a scale|Counting-by-Weight]] rather than by hand —
+handy when "how many" runs into the hundreds of near-identical little things.
+
 ### Serialised
 
 For individually identified units — tools, instruments, devices — where each one matters. Each
@@ -29,6 +32,35 @@ solder reels, liquids, gas bottles. You set a **full capacity** and a **tare** (
 and Gubbins shows a gauge.
 
 ![A consumable item's card, showing its fill gauge](images/item-card-gauge.png)
+
+Updating it is quick: record what you used, weigh it in on a scale, or top it up when you fit a
+fresh one. And when you can't be bothered to reach for the scales, **Estimate** lets you just
+pick a level — *Full, Mostly full, Half, Low* or *Empty* — and the gauge snaps to it. That's
+plenty to keep the [[low-stock alert|Low-Stock-and-Gauges]] honest without weighing a half-empty
+spool every time.
+
+> **💡 Tip**
+> Use Estimate for a quick eyeball, then a proper Weigh-In now and then when you want the number
+> to be exact — for example before starting a long print.
+
+The unit is yours to choose — grams, millilitres, metres, feet, whatever suits the material. A
+100 m drum of Cat6 measured in `m` works exactly like a 1 kg spool measured in `g`: take 14.5 m
+for a network drop and it reads 85.5 m remaining. Amounts can be **fractional**, so you're never
+forced to round to a whole unit.
+
+#### Changing the unit, capacity or tare later
+
+Open the item, go to **Details → Gauge setup**, and edit the unit, full capacity or tare. Handy
+when you mistyped the unit when adding the item, or you've fitted a spool of a different size or
+a reel with a different empty weight.
+
+> **⚠️ Heads-up**
+> Lowering the capacity below the amount currently in the gauge discards the difference — there's
+> nowhere for it to go. Gubbins tells you how much before you save, and records it in the item's
+> [[activity log|Activity-Log]].
+
+Changing the **tare** doesn't change how much is in the gauge, only what future weigh-ins expect
+to see on the scale. To record what you've *used*, use **Update** rather than this.
 
 ### Untracked
 
@@ -59,3 +91,4 @@ quantity would be meaningless. No number at all.
 - **[[Items]]** — creating and editing items.
 - **[[Core concepts|Core-Concepts]]** — how tracking, stock and locations fit together.
 - **[[Batches & lots|Batches-and-Lots]]** — splitting stock by delivery and expiry.
+- **[[Counting by weight|Counting-by-Weight]]** — counting bulk stock on a scale.

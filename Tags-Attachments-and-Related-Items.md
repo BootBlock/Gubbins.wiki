@@ -8,16 +8,62 @@ tabs in an item's details.
 
 ## Tags
 
-**Where to find it:** the **Classification** tab of an item's details.
+**Where to find it:** the **Classification** tab of an item's details (for items), the **Edit
+location** dialog (for locations), and the **Tags** management screen (to tidy the whole set).
 
-A **tag** is a freeform label you can stick on any item — `fragile`, `on-loan`, `project-x`,
-`vintage`. Unlike a category (an item has one), an item can have **many** tags, and you can
-[[filter and search|Text-Query-Syntax]] by them. Tags are perfect for cross-cutting groupings
-that don't fit a single category.
+A **tag** is a freeform label you can stick on any item **or location** — `fragile`, `on-loan`,
+`project-x`, `vintage`. Unlike a category (an item has one), a thing can have **many** tags, and
+you can [[filter and search|Text-Query-Syntax]] by them. Tags are perfect for cross-cutting
+groupings that don't fit a single category.
+
+The tag box is a **drop-down you can also type into**. Click it to see the tags you already use
+and pick one from the list, or just type a new name — you are never limited to what's in the
+list. Press **Enter** (or a comma) to add whatever you've typed; as you type, the list narrows to
+matching tags. A brand-new name creates the tag, and existing names are reused
+**case-insensitively**, so `Fragile` and `fragile` are always the same tag.
+
+The **same dictionary is shared** between items and locations: tag an item `waterproof` and a
+location `waterproof`, and they use one tag — so a rename or a merge tidies both at once.
 
 > **💡 Tip**
 > Tags shine for temporary or overlapping states — tag everything going to a show `expo-2026`,
 > then filter to that tag to pack, and remove it afterwards.
+
+### Tagging locations
+
+Open a location's **Edit** dialog to give it tags — `mobile`, `off-site`, `climate-controlled`.
+The location sidebar then grows a row of **tag chips** at the top: tap one (or several) to narrow
+the tree to the locations that carry them, keeping their parents in view so you never lose your
+place. Tap **Clear** to show everything again.
+
+### Showing tags on item cards
+
+Tags can appear right on the item **cards, rows and table** so you can eyeball them without
+opening an item. Turn it on from the inventory **⋯ → Card fields** picker: add **Tags** to the
+shown fields (and drag it into whatever position you like). It's off by default, so cards stay
+uncluttered until you ask for it.
+
+### Managing the tag set
+
+**Where to find it:** the **Manage tags** screen — from the inventory **⋯ (More)** menu
+(**Tags**, right below **Categories**), or the command palette (`Ctrl/⌘ + K`).
+
+This is the place to tidy the whole dictionary. Every tag is listed with how many items and
+locations carry it, and you can:
+
+- **Add** a tag up front, before you attach it to anything.
+- **Rename** a tag — the new name flows to every item and location at once.
+- **Merge** two tags into one (handy for folding a typo like `fragil` into `fragile`) — every
+  item and location on the old tag moves to the one you keep.
+- **Delete** a tag, which removes it from everything that carries it.
+
+> **ℹ️ Note**
+> Renaming to a name that already exists offers to **merge** into that tag instead — so you never
+> end up with two tags that mean the same thing.
+
+If you collect a lot of tags, the list splits into pages using the same
+[[pagination control|Inventory-Views]] as the rest of the app — turn it on with **Paginate list**
+(or **Settings → Inventory → Lists**), and every tag stays reachable however many you have.
 
 ## Attachments & datasheets
 

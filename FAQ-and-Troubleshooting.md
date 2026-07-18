@@ -40,6 +40,19 @@ card onto a location.
 
 ## Troubleshooting
 
+**Gubbins says my browser isn't supported — but my browser is up to date.**
+Then it very likely *is* supported, and something else is withholding the storage Gubbins needs.
+Read that screen: it works out the specific cause and says what to try. Usually it's an insecure
+`http://` address, a content blocker or privacy extension stopping one of Gubbins' scripts,
+blocked cookies/site data, or a private/incognito window — none of which mean your browser can't
+run Gubbins. Only when all of those are ruled out does the screen conclude it's the browser. See
+[[Supported browsers|Installing-Gubbins]] for the full list of causes.
+
+**Gubbins is stuck on "Preparing secure storage…".**
+That's the one-time setup Gubbins does on your first visit, and it normally finishes on its own in
+a moment. If it lingers, press **Reload**. If it then reports a different cause, follow the advice
+it gives — see [[Supported browsers|Installing-Gubbins]].
+
 **My data disappeared / the app is empty.**
 The most common cause is the browser clearing its storage for Gubbins. Restore from a
 [[backup|Backup-and-Restore]] or re-[[sync|Cloud-Sync]]. To prevent it, [[install the
@@ -57,12 +70,48 @@ device (limited on iOS). See [[Reminder notifications|Reminder-Notifications]].
 It needs the [[Live camera scanning|Camera-Scanning]] capability enabled and camera permission.
 Printed [[labels|QR-Codes-and-Label-Printing]] work regardless.
 
+**A clear barcode won't scan.**
+Centre it in the framing box — Gubbins reads the part of the picture inside your viewfinder, so it
+needn't fill the whole screen. Good light and a steady hand help; if it still won't read, type or
+paste the number into the box at the bottom. Gubbins reads QR codes and the common retail barcodes
+(EAN‑13/8, UPC‑A/E) plus Code 128/39 part labels. See [[Camera scanning|Camera-Scanning]].
+
+**I scanned a barcode and got a website link.**
+That packaging had a **marketing QR code** (a link) as well as its barcode, and the camera picked
+up the QR. Gubbins won't save a link as a barcode — it offers to open it instead. Aim at the
+product's own barcode (the striped one) to record that.
+
+**Which version am I running?**
+It's the first thing on the **About** screen — **Settings → App → About Gubbins**. See
+[[About & diagnostics|About-and-Diagnostics]].
+
+**How do I report a problem?**
+Open **Settings → App → About Gubbins**, expand **Diagnostics** and press **Refresh**, then press
+**Open issue on GitHub** — the report arrives with your version, browser and device details
+already filled in, so there's no back-and-forth working out what you're running. Nothing is
+gathered until you press **Refresh**, and your inventory is never included. See
+[[About & diagnostics|About-and-Diagnostics]].
+
+**After an update, Gubbins asks me to reset or purge my data. Why?**
+Gubbins is still in early, rapid development (before version **1.0**). As new features land, the
+shape of the local database changes — and while it's this young, those changes aren't migrated
+automatically. When an update needs a newer database than your device has, Gubbins can't carry your
+existing data forward, so it asks you to start fresh. **This is expected before 1.0**, not a bug or
+data corruption. On that screen you can back up your data first (download a raw `.sqlite` copy or a
+JSON export) and then reset to continue. Once Gubbins reaches 1.0, updates will preserve your data.
+
+> **⚠️ Heads-up**
+> Take a [[backup|Backup-and-Restore]] regularly while Gubbins is pre-1.0, so a schema reset never
+> costs you more than the changes since your last backup.
+
 > **💡 Tip**
 > Whatever the issue, a recent [[backup|Backup-and-Restore]] is the best safety net — take one
 > before big changes and you can always get back to a known-good state.
 
 ## Related pages
 
+- **[[About & diagnostics|About-and-Diagnostics]]** — your version, and the details to attach when
+  reporting a problem.
 - **[[Privacy & security|Privacy-and-Security]]** — the privacy details in full.
 - **[[Backup & restore|Backup-and-Restore]]** and **[[Storage triage|Storage-Triage]]** — keeping
   data safe and lean.

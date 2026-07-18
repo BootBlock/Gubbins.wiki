@@ -18,6 +18,14 @@ Get your data out in whichever form suits:
 Exports can be **scoped** — the whole inventory, a single item, or a
 [[project's|Projects-and-BOM]] sub-folder.
 
+A [[project's bill of materials|Projects-and-BOM]] and the
+[[reorder / shopping list|Reorder-and-Shopping-List]] each export on their own, straight from
+where you're working — as **CSV**, **TSV**, an **Excel workbook (.xlsx)**, **JSON**, a **Markdown**
+table, a printable **HTML** page, or **plain text** — for sharing, ordering or printing a parts
+list. The BOM adds a grouped **EDA BOM (CSV)** for electronics tools like KiCad. The spreadsheet
+formats load on demand the first time you use them, so they never slow the app down; once you've
+[[installed Gubbins|Installing-Gubbins]], they're cached for offline use too.
+
 ## Importing
 
 Bringing data *in* is just as flexible. Paste text or pick a file, and Gubbins detects the format
@@ -25,6 +33,15 @@ and walks you through a review before anything is written:
 
 - **CSV / TSV**, **JSON**, **Markdown**, or even **free-form lines** — Gubbins works out the
   columns and lets you map them.
+- Pasting **free-form lines**, Gubbins recognises a bare order code or listing URL from
+  several suppliers (Amazon, LCSC, DigiKey, RS Components, Farnell, Adafruit) and fills it
+  in as the item's SKU automatically — handy for turning an invoice or order confirmation
+  straight into items.
+
+A [[project's bill of materials|Projects-and-BOM]] and a
+[[purchase list|Purchase-Orders]] each import from where you're working, using the same format
+detection — so a BOM export, a supplier basket or a typed shopping list can be brought in without
+going through the item importer first.
 
 > **💡 Tip**
 > The fastest way to start a big inventory is to paste a list you already have — a spreadsheet

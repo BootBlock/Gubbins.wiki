@@ -32,10 +32,50 @@ which includes a built-in, step-by-step setup guide.
   can trigger Home Assistant automations from inventory changes (e.g. notify when something runs
   low).
 
+## Reading a scale
+
+Everything above sends information *to* Home Assistant. One feature reads *from* it: if you have a
+scale exposed as a Home Assistant entity, [[counting by weight|Counting-by-Weight]] can pull the
+current reading straight into the app rather than you typing it in.
+
+This is **off by default** and enabled on the bridge, by pointing it at your Home Assistant
+instance and giving it a **long-lived access token** (created in Home Assistant under **Profile →
+Security**). Once it's on, the *Count by weight* dialog gains a scale picker, a **Read the scale**
+button and a **Read the container** button for weighing the empty tray. The in-app setup guide
+covers the settings on its **Run the bridge** step.
+
+> **💡 Tip**
+> When the bridge starts with this turned on, it checks the connection to Home Assistant there and
+> then, and says so in its log if the address is wrong or the token was rejected — rather than
+> leaving you to find out the first time you press **Read the scale**.
+
+> **ℹ️ Note**
+> The token lives on the bridge, not in the app — the app only ever receives the resulting weight.
+> The bridge can *read* entity states and nothing else: it cannot call a Home Assistant service, so
+> it can't switch, unlock or actuate anything in your home.
+
+The reading goes through the bridge rather than the app talking to Home Assistant directly,
+because a browser on a secure page isn't allowed to contact a plain-`http` address on your
+network. The bridge sits on the same network as Home Assistant, so it can.
+
 ## Discovery
 
-The bridge can advertise itself on your network (mDNS/zeroconf), so Home Assistant can **discover**
+Discovery works in both directions, and each side is separately opt-in.
+
+The bridge can **advertise itself** on your network (mDNS/zeroconf), so Home Assistant can discover
 it rather than you typing addresses — an opt-in, locally-gated convenience.
+
+The bridge can also **find Home Assistant**, so you don't have to type its address into the bridge
+either. Switch it on and leave the address blank: the bridge asks your network where Home Assistant
+is when it starts, uses the address it advertises, and says which one it found in its log.
+
+> **ℹ️ Note**
+> A discovered address is only ever a suggestion. An address you set yourself always wins, the
+> long-lived access token is still required — discovery never finds a credential — and what the
+> bridge may do with Home Assistant is unchanged: read entity states, nothing more.
+
+If nothing answers, the bridge just starts without a scale connection and tells you so; set the
+address directly and restart.
 
 ## Optional write-back
 

@@ -17,6 +17,8 @@
 - [[Tags, attachments & related|Tags-Attachments-and-Related-Items]]
 - [[Custom fields & capabilities|Custom-Fields-and-Capabilities]]
 - [[Low stock & gauges|Low-Stock-and-Gauges]]
+- [[Counting by weight|Counting-by-Weight]]
+- [[Container weights|Container-Weights]]
 - [[Bulk edit & clone|Bulk-Edit-and-Clone]]
 - [[Inventory views|Inventory-Views]]
 
@@ -83,6 +85,7 @@
 - [[Export & import|Export-and-Import]]
 - [[Migrating from another tool|Migrating-from-Another-Tool]]
 - [[Storage triage|Storage-Triage]]
+- [[Danger zone: erasing data|Danger-Zone-Erasing-Data]]
 
 **Bridge & Home Assistant**
 - [[Bridge overview|Bridge-Overview]]
@@ -93,6 +96,7 @@
 
 **Settings & customisation**
 - [[Appearance & theming|Appearance-and-Theming]]
+- [[Branding|Branding]]
 - [[Dashboard & widgets|Dashboard-and-Widgets]]
 - [[Modular UI|Modular-UI]]
 - [[Language & region|Language-and-Region]]
@@ -101,6 +105,8 @@
 
 **Reference**
 - [[Command palette & shortcuts|Command-Palette-and-Shortcuts]]
+- [[Calculations in number fields|Calculations-in-Number-Fields]]
 - [[Glossary]]
 - [[FAQ & troubleshooting|FAQ-and-Troubleshooting]]
 - [[Privacy & security|Privacy-and-Security]]
+- [[About & diagnostics|About-and-Diagnostics]]
