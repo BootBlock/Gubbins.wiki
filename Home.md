@@ -5,7 +5,7 @@ equipment, collections, household supplies, or a whole workshop. It runs entirel
 browser, works fully offline, and keeps all of your data on your own device.
 
 This wiki explains every feature, concept, option and setting, with pictures. If you're new,
-start with the four pages below; otherwise jump straight to a section from the sidebar.
+start with the three pages below; otherwise jump straight to a section from the sidebar.
 
 ## New here? Start with these
 
